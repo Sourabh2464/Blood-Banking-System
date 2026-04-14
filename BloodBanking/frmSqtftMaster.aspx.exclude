@@ -1,0 +1,108 @@
+<%@ Page Language="C#" MasterPageFile="MasterPage_Relocare.master" AutoEventWireup="true" CodeFile="frmSqtftMaster.aspx.cs" Inherits="frmSqtftMaster" Title="Untitled Page" %>
+
+<%@ Register Assembly="System.Web.Extensions, Version=1.0.61025.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35"
+    Namespace="System.Web.UI" TagPrefix="asp" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
+    <table style="width: 99%">
+        <tr>
+            <td align="left" colspan="3" rowspan="">
+                <asp:Label ID="lblSqt" runat="server" CssClass="labelDeatail" Height="19px" Text="Sqt ft Master"
+                    Width="127px" Font-Bold="True"></asp:Label>
+                &nbsp;&nbsp;<asp:ScriptManager ID="ScriptManager1" runat="server">
+                </asp:ScriptManager>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" class="tdclass" colspan="3">
+                &nbsp; &nbsp;
+                <asp:Button ID="btnAddSqtft" runat="server" OnClick="btnAddSqtft_Click" Text="Add New" /></td>
+        </tr>
+        <tr>
+            <td class="tdclass" colspan="3" rowspan="1" style="width: 863px; height: 398px">
+                <asp:UpdatePanel ID="UPGridSqtft" runat="server">
+                    <ContentTemplate>
+<TABLE><TBODY><TR><TD style="WIDTH: 3px" align=left colSpan=2 rowSpan=2><asp:GridView id="GV_SqtFt" runat="server" Width="359px" CssClass="datagrid" CellPadding="4" AutoGenerateColumns="False" AllowPaging="True" __designer:wfdid="w87">
+<FooterStyle CssClass="gridFooter"></FooterStyle>
+<Columns>
+<asp:BoundField ReadOnly="True" DataField="UserId" Visible="False" SortExpression="UserId" HeaderText="UserId"></asp:BoundField>
+<asp:BoundField DataField="UserType" SortExpression="UserType" HeaderText="User Type"></asp:BoundField>
+<asp:BoundField DataField="UserRole" SortExpression="UserRole" HeaderText="User Role"></asp:BoundField>
+<asp:TemplateField HeaderText="Edit" ShowHeader="False"><ItemTemplate>
+                                                    <asp:ImageButton ID="imgEditButton" runat="server" AccessKey="E" CausesValidation="False"
+                                                        CommandName="Select" ImageUrl="~/Images/icon-pencil.gif" meta:resourcekey="imgEditButtonResource1"
+                                                        ToolTip="Click to edit selected record" />&nbsp;
+                                                
+</ItemTemplate>
+</asp:TemplateField>
+<asp:TemplateField HeaderText="Delete" ShowHeader="False"><ItemTemplate>
+                                                    <asp:ImageButton ID="imgDeleteButton" runat="server" AccessKey="D" CausesValidation="False"
+                                                        CommandName="Delete" ImageUrl="~/Images/icon-delete.gif" meta:resourcekey="imgDeleteResource1"
+                                                        ToolTip="Click to delete selected record" />&nbsp;
+                                                
+</ItemTemplate>
+</asp:TemplateField>
+</Columns>
+
+<RowStyle CssClass="ItemStyle"></RowStyle>
+
+<EditRowStyle CssClass="EditItemStyle"></EditRowStyle>
+
+<SelectedRowStyle CssClass="SelectedItemStyle"></SelectedRowStyle>
+
+<HeaderStyle CssClass="gridHeader"></HeaderStyle>
+
+<AlternatingRowStyle CssClass="AlternateItemStyle"></AlternatingRowStyle>
+</asp:GridView> &nbsp;</TD></TR><TR></TR></TBODY></TABLE>
+</ContentTemplate>
+                    <triggers>
+<asp:AsyncPostBackTrigger ControlID="btnOk" EventName="Click"></asp:AsyncPostBackTrigger>
+</triggers>
+                </asp:UpdatePanel>&nbsp;<asp:Panel ID="pnlDetail" runat="server" CssClass="modalPopup ">
+                    <asp:Panel ID="pnlHeadSqt" runat="server" CssClass="modalPopupHeader " Height="22px"
+                        Width="56%">
+                        <div>
+                            <span style="font-size: 10pt; font-family: Geneva, Arial, san-serif">
+                                <asp:Label ID="lblHeader" runat="server" Font-Bold="True" Text="Add Sqt Ft" Width="306px"></asp:Label></span>&nbsp;
+                        </div>
+                    </asp:Panel>
+                    <table>
+                        <tbody>
+                            <tr>
+                                <td colspan="2">
+                                    <asp:UpdatePanel ID="UPSqtft" runat="server">
+                                        <ContentTemplate>
+<TABLE><TBODY><TR><TD style="WIDTH: 100px; HEIGHT: 23px"><asp:Label id="Label1" runat="server" Width="127px" CssClass="labelDeatail" Text="Name" __designer:wfdid="w98"></asp:Label></TD><TD style="WIDTH: 100px; HEIGHT: 23px"><asp:TextBox id="txtName" runat="server" __designer:wfdid="w99"></asp:TextBox></TD></TR><TR><TD style="WIDTH: 100px; HEIGHT: 21px"><asp:Label id="Label3" runat="server" Width="127px" CssClass="labelDeatail" Text="From" __designer:wfdid="w100"></asp:Label></TD><TD style="WIDTH: 100px; HEIGHT: 21px"><asp:TextBox id="txtFrom" runat="server" __designer:wfdid="w101"></asp:TextBox></TD></TR><TR><TD style="WIDTH: 100px; HEIGHT: 22px"><asp:Label id="Label4" runat="server" CssClass="labelDeatail" Text="To" __designer:wfdid="w102"></asp:Label></TD><TD style="WIDTH: 100px; HEIGHT: 22px"><asp:TextBox id="txtTo" runat="server" Width="147px" __designer:wfdid="w103"></asp:TextBox></TD></TR><TR><TD><asp:Label id="Label5" runat="server" CssClass="labelDeatail" Text="Status" __designer:wfdid="w104"></asp:Label></TD><TD><asp:RadioButton id="RdActive" runat="server" Text="Active" __designer:wfdid="w105" GroupName="groupStatus"></asp:RadioButton> <asp:RadioButton id="RdInactive" runat="server" Width="73px" Text="InActive" __designer:wfdid="w106" GroupName="groupStatus"></asp:RadioButton></TD></TR></TBODY></TABLE><asp:HiddenField id="HSqtvalue" runat="server" __designer:dtid="1407374883553314" __designer:wfdid="w107"></asp:HiddenField> 
+</ContentTemplate>
+                                        <triggers>
+<asp:AsyncPostBackTrigger ControlID="btnAddSqtft" EventName="Click"></asp:AsyncPostBackTrigger>
+</triggers>
+                                    </asp:UpdatePanel>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table border="0" cellpadding="0" cellspacing="0" style="width: 57%">
+                        <tbody>
+                            <tr>
+                                <td style="width: 488px; height: 39px; text-align: center">
+                                    <hr style="width: 306px" />
+                                    <asp:Button ID="btnOk" runat="server" CausesValidation="False" Text="Ok" Width="49px" />
+                                    <asp:Button ID="btnCancel" runat="server" AccessKey="N" Text="Cancel" />
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <td style="height: 40px; text-align: center">
+                    </td>
+                </asp:Panel>
+                &nbsp;
+                <cc1:ModalPopupExtender ID="ModalPopupExtender" runat="server" BackgroundCssClass="modalBackground "
+                    CancelControlID="btnCancel" DropShadow="false" OnCancelScript="HideModalPopup()"
+                    PopupControlID="pnlDetail" PopupDragHandleControlID="pnlHeadSqt" TargetControlID="pnlHeadSqt">
+                </cc1:ModalPopupExtender>
+            </td>
+        </tr>
+    </table>
+</asp:Content>
+

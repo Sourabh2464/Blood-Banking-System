@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+	<siteMapNode title="Home " description="Home Page">
+		<siteMapNode title="Master" description="">
+			<siteMapNode title="Parameter Group Master" description="">
+			</siteMapNode>
+			<siteMapNode title="User Role Master" description="">
+			</siteMapNode>
+			<siteMapNode title="Agent Master" description="">
+			</siteMapNode>
+			<siteMapNode title="Amenities Master" description="">
+			</siteMapNode>
+			<siteMapNode title="Square Fit Master" description="">
+			</siteMapNode>
+			<siteMapNode title="Builder Master" description="">
+			</siteMapNode>
+		</siteMapNode>
+		<siteMapNode title="Trans" description="">
+			<siteMapNode title="Customer Buying" description="">
+			</siteMapNode>
+			<siteMapNode title="Buying Renting" description="">
+			</siteMapNode>
+		</siteMapNode>
+	</siteMapNode>
+</siteMap>

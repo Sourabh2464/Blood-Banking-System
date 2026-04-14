@@ -1,0 +1,168 @@
+﻿#main {
+    width:100%;
+    height:100%;
+}
+.left {
+    float:left;
+    width: 70%;
+    height: 100%;
+}
+
+.center {
+    float:left;
+    width: 29%;
+    height: 100%;
+}
+.leftInner {
+    float:left;
+    width: 60%;
+    height: 30px;
+}
+
+.centerInner {
+    float:left;
+    width: 39%;
+    height: 30px;
+}
+.right {
+    float:right;
+    width: 150px;
+    height: 200px;
+} 
+
+.tablediv
+ {
+	display:  table;
+	width:100%;
+	background-color:#eee;
+	border:1px solid  #666666;
+	border-spacing:5px;/*cellspacing:poor IE support for  this*/
+	border-collapse:separate;
+}
+.celldiv 
+{
+	float:left;/*fix for  buggy browsers*/
+	display:  table-cell;
+	width:100%;
+	height:400px;
+	background-color:white;
+}
+.celldivInnerCell
+ 
+{
+	float:left;/*fix for  buggy browsers*/
+	display:  table-cell;
+	width:100%;
+	height:150px;
+	background-color:white;
+}
+.rowdiv  
+{
+	display:  table-row;
+	width:auto;
+}
+/*Table*/
+.table
+{
+	width: 100%;
+	border:0;
+	/*background-color:rgb(234,234,234);*/
+}
+.leftUpperGraphTd
+{
+	width: 75%;
+	border:0;
+	height:450px;
+	/*background-color:rgb(255,240,255);*/
+}
+.rightUpperExpenseTd
+{
+	width: 25%;
+	border:0;
+	height:450px;
+	background-color:#ffffff;
+}
+.middleTd
+{
+	width: 100%;
+	border:0;
+	height:100px;
+	background-color:#ffffff;
+}
+.innerLeftTd
+{
+	width: 70%;
+	border:0;
+	height:30px;
+	background-color:#ffffff;
+}
+.innerRightTd
+{
+	width: 30%;
+	border:0;
+	height:30px;
+	background-color:#ffffff;
+	text-align:center;
+}
+
+/* Accordion */
+.accordionHeader
+{
+    border: 1px solid #2F4F4F;
+    color: black;
+    background-color:  #d8e4f8;
+      font-family: Arial, Sans-Serif;
+      font-size: 12px;
+      font-weight: bold;
+    padding: 0px;
+    margin-top: 2px;
+    cursor: pointer;
+}
+ 
+#master_content .accordionHeader a
+{
+      color: #FFFFFF;
+      background: none;
+      text-decoration: none;
+}
+ 
+#master_content .accordionHeader a:hover
+{
+      background: none;
+      text-decoration: underline;
+}
+ 
+.accordionHeaderSelected
+{
+    border: 1px solid #2F4F4F;
+    color: white;
+    background-color: #5078B3;
+      font-family: Arial, Sans-Serif;
+      font-size: 12px;
+      font-weight: bold;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+ 
+#master_content .accordionHeaderSelected a
+{
+      color: #FFFFFF;
+      background: none;
+      text-decoration: none;
+}
+ 
+#master_content .accordionHeaderSelected a:hover
+{
+      background: none;
+      text-decoration: underline;
+}
+ 
+.accordionContent
+{
+    background-color: white;
+    border: 1px Solid #2F4F4F;
+    border-top: none;
+    padding: 5px;
+    padding-top: 10px;
+}		

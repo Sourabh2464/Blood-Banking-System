@@ -1,0 +1,102 @@
+﻿.MainMenu
+{
+   background-color:#006BB7;
+   color:#ffffff;
+   font-family:Arial;
+   font-size:9pt;
+   font-weight:bold;
+   border:None;
+  text-decoration:none;
+  
+}
+
+.DynamicMenuItemStyle
+{
+   background-color:#006BB7;
+   color:#ffffff;
+   font-family:Arial;
+   font-size:9pt;
+   font-weight:normal;
+   border-color:Black;
+   border-width:1px;
+   border:solid;
+   text-decoration:none;
+}
+.DynamicHoverStyle
+{
+   background-color:#ffffff;
+   color:#03274b;
+   font-family:Arial;
+   font-size:9pt;
+   border:None;
+   text-decoration:none;
+     
+}
+.DynamicMenuStyle
+{
+   background-color:#006BB7;
+   color:#ffffff;
+   font-family:Arial;
+   font-size:9pt;
+   font-weight:bold;
+   border-color:Black;
+   border-width:1px;
+   border:solid;
+   text-decoration:none;
+   
+}
+.StaticMenuItemStyle
+{
+   background-color:#006BB7;
+   color:#ffffff;
+   font-family:Arial;
+   font-size:9pt;
+   font-weight:bold;
+   text-decoration:none;
+    
+}
+.StaticSelectedStyle
+{
+   background-color:#006BB7;
+   color:#ffffff;
+   font-family:Arial;
+   font-size:9pt;
+   font-weight:bold;
+   text-decoration:none;
+}
+.StaticMenuStyle
+{
+    background-color:#006BB7;
+    color:#ffffff;
+    text-decoration:none;
+}
+
+.StaticHoverStyle
+{
+   background-color:#006BB7;
+   color:#ffffff;
+   font-family:Arial;
+   font-size:9pt;
+   font-weight:bold;
+   text-decoration:none;
+}
+.footer-text {
+  font-family:Arial, Helvetica, sans-serif;
+  font-size:11px;
+  color:#A4A4A4;
+  padding:6px 0px 0px 15px;
+}
+.DynamicMenuZIndex
+{
+	z-index: 999;
+}
+
+/*
+.DynamicSelectedStyle
+{
+   background-color:White;
+   color:Black;
+   font-family:Arial;
+   font-size:10pt;
+   font-weight:bold;
+}*/

@@ -1,0 +1,57 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Home_MasterPage.master.cs" Inherits="Home_MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>Home Page</title>
+</head>
+<body>
+
+<script type="text/javascript" src="Javascript/stmenu.js"></script>
+<script type="text/javascript" src="Javascript/stcode.js"></script>
+<script type="text/javascript" src="Javascript/steffie.js"></script>
+<script type="text/javascript" src="Javascript/steffslip.js"></script>
+    <form id="form1" runat="server">
+    <div>
+        <table  style="left: 0px; width: 102%; position: absolute; top: 5px; height: 100%; background-image: url(Images/Background1.jpg); text-align: left;">
+            <tr>
+                <td valign ="top" ; colspan="2" style="height: 74px; width: 956px;">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" valign="top" style="height: 1px; width: 956px; background-image: url(big tab design1.jpg);">
+                
+                <script type="text/javascript">
+
+stm_bm(["menu1a91",830,"","blank.gif",0,"","",0,0,250,0,1000,1,0,0,"","",0,0,1,2,"default","hand",""],this);
+stm_bp("p0",[0,4,0,0,0,3,5,0,100,"",-2,"",-2,50,0,0,"#999999","transparent","",3,0,0,"#000000"]);
+stm_ai("p0i0",[0,"Home","","",-1,-1,0,"Default.aspx","_self","","Home","","",5,5,0,"","",0,0,0,0,1,"#FFFFF7",1,"#993333",1,"big%20tab%20design1.jpg","big%20tab%20design.gif",3,1,0,0,"#FFFFF7","#000000","#000000","#000099","10pt Trebuchet MS","10pt Trebuchet MS",0,0],0,30);
+stm_ai("p0i1",[6,1,"#BCDEFA","",-1,-1,0]);
+stm_aix("p0i2","p0i0",[0,"About Us","","",-1,-1,0,"#","_self","","About Us","","",5,5,0,"","",0,0,0,0,1,"#FFFFF7",1,"#993333",1,"big%20tab%20design1.jpg","big%20tab%20design.gif",1],0,30);
+stm_aix("p0i3","p0i1",[]);
+stm_aix("p0i4","p0i2",[0,"Contact Us","","",-1,-1,0,"#","_self","","Contact Us"],0,30);
+stm_aix("p0i5","p0i1",[]);
+stm_aix("p0i4","p0i2",[0,"Complaint Book","","",-1,-1,0,"Complaint.aspx","_self","","Complaint Book"],0,30);
+stm_aix("p0i5","p0i1",[]);
+stm_ep();
+stm_em();
+</script>
+                </td>
+            </tr>
+            <tr>
+                <td valign ="top";colspan="2" style="width: 980px; height: 530px">
+        <asp:contentplaceholder id="ContentPlaceHolder1" runat="server">
+        </asp:contentplaceholder>
+                </td>
+            </tr>
+            <tr>
+                <td valign ="top"; colspan="2" style="width: 956px">
+                    <asp:Label ID="LabelA4" runat="server" CssClass="labelDeatail" Text="Copyright © Lohit Softech Pvt. Ltd. All Rights Reserved"
+                        Width="353px"></asp:Label></td>
+            </tr>
+        </table>
+        &nbsp;</div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,645 @@
+﻿body 
+{
+	background-color:#ECF2F8;
+}
+
+A 
+{
+	COLOR: #003399; FONT-FAMILY: Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+
+A:hover 
+{
+	TEXT-DECORATION: underline
+}
+	
+A:active
+{	
+	text-decoration:	none;
+	color:	#ffffff;
+	 
+}	
+		
+.table
+{
+	width: 100%;
+	border:0;
+}
+
+.datagrid
+{ 
+	width: 100%;
+	font-size: 11pt;
+	Color: #00008b;
+	height: 1%;
+	font-family: Arial;
+}
+
+.gridFooter
+{
+	background-color:#006BB7;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+.gridpager
+{
+	font-size: Smaller;
+	color: #ffffff;
+	background-color: #03274b;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.gridHeader
+{
+	font-size: 12px;
+	color: #ffffff;
+	font-family: Arial;
+	background-color:#006BB7;
+	font-weight: bold;
+	text-transform: capitalize ;
+}
+
+.ItemStyle
+{
+	font-size: 11px;
+	color: #333333;
+	font-family: Arial;
+	background-color: #ECF2F8;
+}
+
+.AlternateItemStyle
+{
+	font-size: 11px;
+	color: #00008B;
+	font-family: Arial;
+    background-color:#ffffff;  
+}
+
+.SelectedItemStyle
+{
+	font-size: 11px;
+	color: #333333;
+	font-family: Arial;
+    background-color:#E2DED6;
+    font-weight:bold 
+       
+}
+
+.SelectedItemStyles
+{
+	font-size: 15px;
+	color: #333333;
+	font-family: Arial;
+    background-color:#E2DED6;
+    font-weight:bold 
+       
+}
+
+.EditItemStyle
+{
+	font-size: 11px;
+	color: #333333;
+	font-family: Arial;
+    background-color:#E2DED6;
+    font-weight:bold 
+}
+
+.tdsubHead
+{
+	background-color:#D8D8C7;
+	color:#00008b;
+	height:20px;
+	font-size:12px;
+	font-family: Arial;
+}
+
+.tdspace
+{
+	height:20px;
+}
+
+.space1px
+{
+	height:1Px;
+	background-color:#ffffff;
+}
+
+.tdHead
+{
+	background-color:#03274b;
+	color:#ffffff;
+	height:20px;
+	font-size:13px;
+	font-family: Arial;
+}
+
+.trfooter
+{
+	background-color:#03274b;
+	color:#00008b;
+	height:20px;
+	font-size:12px;
+	font-family: Arial;
+}
+
+.anch
+{
+	color:#ffffff;
+	font-size:12px;
+	font-family: Arial;
+	font-weight: bold;
+	text-decoration:	none;
+}
+
+.tdDetail
+{
+	width: 5%;
+	border:0;
+	height:30px;
+	background-color:#ffffff;
+}
+
+.tdStyle
+{
+	border:0;
+	height:30px;
+}
+
+.tableForDetail
+{
+	width: 100%;
+	border:0;
+	background-color:#ECF2F8;
+}
+
+.tdfordetail
+{
+	width: 20%;
+	height:30px;
+}
+
+.labelDeatail
+{
+ color:#00008b;
+ font-size:12px;
+ font-family: Arial;
+ text-align:left;  
+}
+
+.labelDeatailsp
+{
+ color:#00008b;
+ font-size:10px;
+ font-family: Arial;
+}
+
+.TextBoxDeatail
+{
+ font-size:12px;
+ font-family: Arial;
+ width:165px;
+}
+
+.MltTextBoxDeatail
+{
+ font-size:12px;
+ font-family: Arial;
+ width:225px;
+ height:55px;
+}
+
+.DrpDownDeatail
+{
+ font-size:12px;
+ font-family: Arial;
+ width:172px;
+}
+
+.DropDownDetail
+{
+ font-size:12px;
+ font-family: Arial;
+ width:172px;
+}
+
+.RadioButDeatail
+{
+ font-size:12px;
+ font-family: Arial;
+ color:#00008b;
+}
+
+.TextBoxNumeric
+{
+ font-size:12px;
+ font-family: Arial;
+ font-weight:bold;
+ width:70px;
+ text-align:right;
+}
+
+.ChekBox
+{
+ font-size:12px;
+ font-family: Arial;
+ color:#00008b;
+}
+
+
+.progressBackgroundFilter {
+  position:absolute;
+  top:0px; 
+  bottom:0px; 
+  left:0px;
+  right:0px;
+  overflow:hidden ; 
+  padding:0; 
+  margin:0; 
+  
+  background-color:#000; 
+  filter:alpha(opacity=50); 
+  opacity:0.5;
+  z-index:1000; 
+} 
+
+
+ 
+
+.processMessage { 
+  position:absolute; 
+  top:40%; 
+  left:43%;
+  padding:10px; 
+  width:12%; 
+  height:5%; 
+  z-index:1002; 
+  background-color:#fff;
+} 
+
+
+ .hiddencol
+ {
+        display:none;
+ }
+ .viscol
+ {
+        display:block;
+ }
+
+
+/*TEST
+
+ 
+  .Grid 
+  { 
+    border: 1px solid #57566F; 
+    border-bottom: 2px solid #57566F; 
+    background-color: #FFFFFF;
+    cursor: pointer;
+  }
+  
+ .GridData
+ {
+   border: 0px;
+   border-left: 5px solid black;
+   border-right: 5px solid black;
+   height: 337px;
+ }
+ 
+ .GridFooter
+ {
+   background-image: url(images/grid_footer_bg.gif);
+   cursor: default; 
+   padding: 5px;
+   height: 40px;
+   vertical-align: bottom;
+   border: 0px;
+   border-left: 5px solid black;
+   border-right: 5px solid black;
+ }
+ 
+ .GridFooterText
+ {
+   color: #000000;  
+   font-family: verdana; 
+   font-size: 11px;
+ }
+ 
+ .HeadingRow 
+ { 
+   background-color: #E9E9EB; 
+   background-image: url(images/header_rowBg.gif);   
+ }
+ 
+ .HeadingCell 
+ { 
+   background-image: url(images/header_bg.gif);   
+   background-color: #E9E9EB; 
+   padding: 5px;
+   padding-top: 2px; 
+   padding-bottom: 2px; 
+ }
+ 
+ .HeadingCellHover
+ { 
+   background-image: url(images/header_hoverBg.gif);   
+   background-color: #F6F6F7; 
+ }
+ 
+ .HeadingCellActive
+ { 
+   background-image: url(images/header_activeBg.gif);   
+   background-color: #F6F6F7;  
+ }
+ 
+ .HeadingRow td.FirstHeadingCell
+ { 
+   background-image: url(images/header_bg.gif); 
+ }
+ 
+ .HeadingCellText
+ {
+   font-family: verdana; 
+   font-size: 10px; 
+   font-weight: bold; 
+   text-align: left;
+   color: #000000;
+   padding-top: 3px;
+   padding-bottom: 5px;
+ }
+ 
+ .Row 
+ { 
+   background-color: #FFFFFF; 
+   cursor: default;
+ }
+ 
+ .Row td.DataCell 
+ { 
+   padding: 3px; 
+   padding-top: 2px; 
+   padding-bottom: 1px; 
+   border-bottom: 1px solid #BFDBF5; 
+   font-family: verdana; 
+   font-size: 10px;
+   color: #000000;
+ } 
+ 
+ .SortedDataCell 
+ { 
+   background-color: #F5F5F5; 
+} 
+
+.Row td.LastDataCell 
+{ 
+ background-color: #EFEFF4; 
+} 
+
+.SelectedRow 
+{ 
+}
+
+.SelectedRow td.DataCell 
+{ 
+  background-image: url(images/grid_selected_item_bg.gif); 
+  padding: 2px; 
+  padding-left: 3px; 
+  padding-top: 2px; 
+  padding-bottom: 1px; 
+  font-family: verdana; 
+  font-size: 10px;
+  color: #000000;
+  border-bottom: 1px solid #BFDBF5; 
+  border-right: 0px; 
+}
+
+.SelectedRow td.FirstDataCell 
+{ 
+  border-left: 1px solid #4B4B6F; 
+  border-right: 0px; 
+  padding-left: 2px; 
+  padding-right: 3px; 
+ }
+
+.SelectedRow td.LastDataCell 
+{ 
+  border-right: 1px solid #4B4B6F; 
+}
+
+.GroupHeading
+{
+  color: #706F91; 
+  background-color: #FFFFFF; 
+  font-family: verdana; 
+  font-weight: bold;
+  font-size: 11px; 
+  border-bottom: 2px solid #A5A4BD; 
+  padding-top: 10px;
+  padding-bottom: 3px;
+}
+
+.GroupByCell
+{
+  cursor: pointer;
+}
+
+.GroupByText
+{
+  color: #FFFFFF; 
+  font-size: 11px;   
+ font-weight: bold; 
+  padding-right: 5px;
+}
+
+
+.SliderPopup
+{
+  background-color: #ffffff; 
+  border: 1px solid #4B4B6F; 
+  border-top-color: #9495A2; 
+  border-left-color: #9495A2; 
+  font-size: 11px; 
+  font-family: Verdana;
+  color: #000000;
+}
+*/
+.MaskedEditFocus
+{
+    background-color: #ffffcc;
+    color: #000000;
+}
+.MaskedEditMessage
+{
+	color: #ff0000;
+	font-weight: bold;
+}
+.MaskedEditError
+{
+    background-color: #ffcccc;
+}
+.MaskedEditFocusNegative
+{
+    background-color: #ffffcc;
+    color: #ff0000;
+}
+.MaskedEditBlurNegative
+{
+    color: #ff0000;
+}
+ 
+/************ PasswordStrength Related Styles ***********************/
+.TextIndicator_TextBox1
+{
+     background-color:White ;
+     color:White;
+     font-family:Arial;
+     font-size:x-small;
+     font-style:italic;
+     padding: 2px 3px 2px 3px;
+}
+
+.BarIndicator_TextBox2
+{
+    color:Blue;
+    background-color:Blue;
+}
+
+.BarBorder_TextBox2
+{
+    border-style:solid;
+    border-width:1px;
+    width:200px;
+    vertical-align:middle;
+}
+
+.TextIndicator_TextBox3
+{
+     background-color:Blue;
+     color:Yellow;
+     font-size:small;
+     font-variant:small-caps;
+     padding: 2px 3px 2px 3px;
+}
+
+.TextIndicator_TextBox3_Handle
+{
+	width:16px;
+	height:14px;
+	background-image:url(images/Question.png);
+	overflow:hidden;
+	cursor:help;
+}
+
+.TextIndicator_TextBox1_Strength1
+{
+     background-color:White ;
+     color:Maroon;
+     font-family:Arial;
+     font-size:x-small;
+     font-style:italic;
+     padding: 2px 3px 2px 3px;
+}
+.TextIndicator_TextBox1_Strength2
+{
+     background-color:Gray;
+     color:Orange;
+     font-family:Arial;
+     font-size:x-small;
+     font-style:italic;
+     padding: 2px 3px 2px 3px;
+}
+.TextIndicator_TextBox1_Strength3
+{
+     background-color:Yellow;
+     color:Yellow;
+     font-family:Arial;
+     font-size:x-small;
+     font-style:italic;
+     padding: 2px 3px 2px 3px;
+}
+.TextIndicator_TextBox1_Strength4
+{
+     background-color:Gray;
+     color:Aqua;
+     font-family:Arial;
+     font-size:x-small;
+     font-style:italic;
+     padding: 2px 3px 2px 3px;
+}
+.TextIndicator_TextBox1_Strength5
+{
+     background-color:Gray;
+     color:Lime;
+     font-family:Arial;
+     font-size:x-small;
+     font-style:italic;
+     padding: 2px 3px 2px 3px;
+}
+.tooltip {
+  position: absolute;
+  display:none;
+  padding:1px 2px 1px 2px;
+  border: 1px solid black;
+  background-color:#FFFF99;
+}
+div.MaskedDiv 
+{
+	visibility: hidden;
+	position:absolute;
+	left:0px;
+	top:0px;
+	font-family:verdana;
+	font-weight:bold;
+	padding:40px;
+    z-index:100;
+    background-color:Gray;
+	filter:alpha(opacity=70);
+	opacity:0.7;
+	
+	/*background-image:url(~/Mask.png);
+	/* ieWin only stuff
+	_background-image:none;
+	_filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(enabled=true, sizingMethod=scale  src='~/Mask.png');*/
+}
+
+div.MaskedChildDiv 
+{
+	visibility: hidden;
+	position:absolute;
+	left:0px;
+	top:0px;
+	font-family:verdana;
+	font-weight:bold;
+	padding:40px;
+    z-index:1000;
+   /* background-color:Gray;
+	filter:alpha(opacity=70);
+	opacity:0.7;*/
+	
+	background-image:url(~/Mask.png);
+	/* ieWin only stuff*/
+	_background-image:none;
+	_filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(enabled=true, sizingMethod=scale  src='~/Mask.png');
+}
+
+div.ModalPopup {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	background-color: #ffffdd;
+	position:absolute;
+	/* set z-index higher than possible */
+	z-index:10000;
+	visibility: hidden;
+	 color: Black;
+	border-style: none;
+	border-color: #999999;
+	border-width: 1px;
+    width: auto;
+    height :auto;
+    
+}
+	
+	

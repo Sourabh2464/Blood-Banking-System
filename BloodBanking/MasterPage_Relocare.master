@@ -1,0 +1,195 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage_Relocare.master.cs" Inherits="MasterPage_Relocare" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+ <head id="Head1" runat="server">
+
+    <title>Master Page</title>
+    
+    <link href="Css/Common.css" rel="stylesheet" type="text/css" />
+    <link href="Css/Popup.css" rel="stylesheet" type="text/css" />
+    <link href="Css/MainMenu.css" rel="stylesheet" type="text/css" />
+    <link href="Css/DashBoard.css" rel="stylesheet" type="text/css" />
+    
+ 
+ <%--   <script language="javascript" type ="text/javascript" >
+    
+     onbeforeunload=function call()
+    {
+    if(window.history.forward ==true)
+    {
+   
+      alert('bi');
+    return false;
+    }
+    alert('hi');
+    return false;
+    }
+    
+    </script>--%>
+    <script language="javascript" type="text/javascript"  >
+        window.history.forward(1);
+       // window.history.go(+1)
+        function ConfirmLogOut()
+        {
+           var conf =  confirm("Do you want to log out?"); 
+           if (conf)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        
+    </script> 
+    
+</head>
+<body topmargin="1" leftmargin="0" style="background-color: #ffffff"> 
+    <form id="form1" runat="server">
+        <div style="background-color:#ffffff">
+            <table cellpadding="0" cellspacing="0" border="0" style="background-color: #ffffff; height:100%; background-attachment: fixed; background-image: url(Images/MasterBackground.jpg); width: 103%;" >
+             <tr>
+                 <td valign="top" style="height: 485px; width: 1075px; background-attachment: scroll;">
+                 <div>
+                    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="height:100px">
+                        <tr>
+                            <td colspan="4" style="height: 8px; background-color: #006bb7">
+                            </td>
+                        </tr>
+                    <tr>
+                    <td  valign ="top" ;style="height: 100px; width: 196px;" colspan="2">
+                        <asp:Image ID="Image1" runat="server" Height="100px" ImageUrl="~/Images/blood-drop.jpg"
+                            Width="145px" /></td>
+                    <td style="width:85%; height: 100px;" align="right" valign="MIDDLE" colspan="2" >
+                        <table border="0" cellpadding="0" cellspacing="0" style="width: 773px; height: 81px;">
+                            <tr>
+                                <td style="width: 98px; height: 19px;" colspan="1">
+                                    </td>
+                                <td style="width: 15px; height: 19px;" colspan="1">
+                                    </td>
+                                <td style="width: 50px; height: 19px;" colspan="1">
+                                </td>
+                                <td align="right" style="width: 447px; font-weight: bold; text-transform: capitalize; color: #ff0033; font-size:x-large; font-style: italic; font-variant: normal; text-align: left;" colspan="1" rowspan="3">
+                                    <asp:Label ID="Label111A" runat="server" CssClass=" labelDeatail" Font-Bold="True"
+                                        Height="14px" Text="Hi, " Width="19px"></asp:Label>
+                                    <asp:Label ID="Label1" runat="server" CssClass=" labelDeatail" Font-Bold="True" Height="14px" Width="388px"></asp:Label>&nbsp; &nbsp;</td>
+                            </tr>
+                            <tr style="font-size: 12pt; font-family: Times New Roman">
+                                <td style="width: 98px; height: 5px;" colspan="1">
+                                    </td>
+                                <td style="width: 15px; height: 5px;" colspan="1">
+                                    </td>
+                                <td style="width: 50px; height: 5px;" colspan="1">
+                                    </td>
+                            </tr>
+                            <tr style="font-size: 12pt; font-family: Times New Roman">
+                                <td style="width: 98px; height: 17px;" colspan="1">
+                                </td>
+                                <td style="width: 15px; height: 17px;" colspan="1">
+                                </td>
+                                <td style="width: 50px; height: 17px;" colspan="1">
+                                </td>
+                            </tr>
+                        </table>
+                                <asp:LinkButton ID="lnkHome" runat="server" ForeColor="RoyalBlue" Font-Names="Arial" Font-Size="9pt"  Font-Bold="True" >Home</asp:LinkButton>
+                                    |
+                                    <asp:LinkButton ID="lnkChangepsw" runat="server" Font-Bold="True" Font-Names="Arial"
+                                        Font-Size="9pt" ForeColor="RoyalBlue">Change Password</asp:LinkButton>
+                                    |
+                                    <asp:LinkButton ID="lnkLogOut" runat="server" ForeColor="RoyalBlue" Font-Names="Arial" Font-Size="9pt"  Font-Bold="True" CausesValidation="False" OnClick="lnkLogOut_Click">Log Out</asp:LinkButton>&nbsp;</td>
+                    </tr>
+                        <tr style="font-size: 12pt; font-family: Times New Roman">
+                            <td colspan="4" style="height: 11px; background-color: #006bb7">
+                            </td>
+                        </tr>
+                        <tr style="font-size: 12pt; font-family: Times New Roman">
+                           
+                        </tr>
+                    </table>
+                      </div> 
+                  <table cellpadding="0px"; cellspacing="0px" width="100%" style="font-size: 12pt; font-family: Times New Roman; height: 402px; border-bottom-color: black; border-right-color: black;" >
+                            <tr>
+                                <td colspan="1" style="width: 19%; height: 399px; border-left-color: black; border-bottom-color: black; border-top-style: none; border-top-color: black; border-left-style: none; border-bottom-style: none; border-right: mediumblue 1px solid;" valign="top">
+                                    <table style="width: 176px">
+                                        <tr>
+                                            <td style="width: 105px">
+                                                <asp:TreeView ID="TreeView1" runat="server" ForeColor="Blue" Width="147px" ImageSet="Arrows" Font-Bold="False" >
+                                                    <Nodes>
+                                                        <asp:TreeNode Expanded="True" SelectAction="Expand" Text="Home" Value="Home" NavigateUrl="~/Default2.aspx">
+                                                            <asp:TreeNode Text=" Master" Value=" Master">
+                                                                <asp:TreeNode NavigateUrl="~/frmBloodGroupMaster.aspx" Text="Blood Group Master" Value="User Role Master">
+                                                                </asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmDistrict.aspx" Text="District" Value="District">
+                                                                </asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmCityMaster.aspx" Text="City" Value="City">
+                                                                </asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmArea.aspx" Text="Area" Value="Area">
+                                                                </asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmHospital_Lab_BloodBankingRegistration.aspx" Text="Hospital Registration"
+                                                                    Value="Hospital/Lab/Blood Bank Registration"></asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/FrmUser_Registration.aspx" Text="User Registration Page"
+                                                                    Value="User Registration Page"></asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmCustomer.aspx" Text="New Customer" Value="New Customer">
+                                                                </asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmSupplier.aspx" Text="New Supplier" Value="New Supplier">
+                                                                </asp:TreeNode>
+                                                            </asp:TreeNode>
+                                                            <asp:TreeNode Text="Transaction  Page" Value="Transaction  Page">
+                                                                <asp:TreeNode Text="Sales Entry Form" Value="Blood Group Sales" NavigateUrl="~/frmSales.aspx"></asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/frmPatientInfo.aspx" Text="Patient" Value="Patient"></asp:TreeNode>
+                                                                <asp:TreeNode Text="Purchase Entry Form" Value="Blood Group Purchse Page" NavigateUrl="~/frmPurchaseOrderofHos.aspx"></asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/Donor.aspx" Text="Donor" Value="Donor"></asp:TreeNode>
+                                                                <asp:TreeNode NavigateUrl="~/TestResults.aspx" Text="Donor Test Result" Value="Donor Test Result">
+                                                                </asp:TreeNode>
+                                                            </asp:TreeNode>
+                                                        </asp:TreeNode>
+                                                    </Nodes>
+                                                    <ParentNodeStyle Font-Bold="False" />
+                                                    <HoverNodeStyle Font-Underline="True" ForeColor="#5555DD" />
+                                                    <SelectedNodeStyle Font-Underline="True" ForeColor="#5555DD" HorizontalPadding="0px"
+                                                        VerticalPadding="0px" />
+                                                    <NodeStyle Font-Names="Tahoma" Font-Size="10pt" ForeColor="Black" HorizontalPadding="5px"
+                                                        NodeSpacing="0px" VerticalPadding="0px" />
+                                                </asp:TreeView>
+                                                &nbsp;
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="width: 105px; height: 20px">
+                                                &nbsp;&nbsp;
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td colspan = "5" style="width:106%; height: 399px;" valign="top" >
+                                    <div style="vertical-align:top" >
+                                        <asp:contentplaceholder id="ContentPlaceHolder1" runat="server" >
+                                        </asp:contentplaceholder>
+                                        &nbsp;</div>
+                                </td>
+                                <td colspan="1" style="width: 100%; height: 399px">
+                                </td>
+                            </tr>
+                        </table>
+                 </td>
+             </tr>
+             <tr style="font-size: 12pt; font-family: Times New Roman">
+                    <td style="width: 1075px; border-top:#a4a4a4 solid 1px; height: 50px;" valign="top">
+                    <table width="100%" cellspacing="0" cellpadding="0">
+      <tr>
+        <td class="footer-text" style="width: 267px; height: 24px">Copyright &copy; Lohit Softech Pvt. Ltd. All Rights Reserved</td>
+        <td width="420" style="height: 24px">&nbsp;</td>
+        <td width="200" class="footer-text" style="height: 24px">Terms and Conditions | Privacy Policy </td>
+      </tr>
+    </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+</body>
+
+</html>

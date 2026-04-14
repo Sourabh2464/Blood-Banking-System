@@ -1,0 +1,86 @@
+using System;
+using System.Data;
+using System.Configuration;
+using System.Collections;
+using System;
+using System.Data;
+using System.Data.SqlClient;
+using System.Configuration;
+using System.Collections;
+using System.Web;
+using System.Web.Security;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Web.UI.WebControls.WebParts;
+using System.Web.UI.HtmlControls;
+using System.Web.Configuration;
+using DBClass;
+using MSMGMTSYSTEM;
+using System.Data.OracleClient;
+
+public partial class frmParameterGroup : System.Web.UI.Page
+{
+
+    ImageButton imgbuttonEdit = new ImageButton();
+    ImageButton imgbuttonDelete = new ImageButton();
+    int itemCounter;
+    Boolean itemFound;
+    Database objdb;
+    //DataSet dssearch;
+    MainClass objBl = new MainClass();
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        Manager.DbType = "mssql";
+        objdb = Manager.CreateDatabase(ConfigurationSettings.AppSettings["BPCS"].ToString());
+        if (!Page.IsPostBack)
+        {
+            ViewState["OrderBy"] = "";
+            hdnsearch.Value = "";
+           // objBl.Fill_Seach_ListValues("PARAMETER_GROUP_MASTER", DropDownList2, "PARAMETER_GROUP_ID,GroupCode", " ", "-", "PARAMETER_GROUP_ID", "-Select-");
+            objBl.Fill_Seach_DetailOrderBy("VWPARAMETERGROUP", dtgParameter, drpSearchList.SelectedValue, txtSearchText.Text.ToString().ToUpper().Trim().Replace("'", "''"), ViewState["OrderBy"].ToString().Trim());
+           // hdnSearchVal.Value = drpSearchList.SelectedItem.Value;
+           // objBl.Fill_Count_of_Grid(dtgParameter, drpPageCount);
+           // EnableLinks();
+        }
+    }
+    protected void cmdAddNew_Click(object sender, ImageClickEventArgs e)
+    {
+        ModalPopupExtender1.Show();
+    }
+    protected void cmdSearch_Click(object sender, ImageClickEventArgs e)
+    {
+
+    }
+    protected void cmdClearSearch_Click(object sender, ImageClickEventArgs e)
+    {
+
+    }
+    protected void OkButton_Click(object sender, EventArgs e)
+    {
+
+    }
+    protected void dtgParameter_ItemCommand(object source, DataGridCommandEventArgs e)
+    {
+
+    }
+    protected void dtgParameter_PageIndexChanged(object source, DataGridPageChangedEventArgs e)
+    {
+
+    }
+    protected void OnColSortSelected(object source, DataGridSortCommandEventArgs e)
+    {
+
+    }
+    protected void dtgParameter_ItemDataBound(object sender, DataGridItemEventArgs e)
+    {
+
+    }
+    protected void drpPageCount_SelectedIndexChanged(object sender, EventArgs e)
+    {
+
+    }
+    protected void LinkCommand(object sender, CommandEventArgs e)
+    {
+
+    }
+}
